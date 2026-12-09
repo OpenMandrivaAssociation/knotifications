@@ -13,6 +13,7 @@ URL: https://kde.org/
 License: GPL
 Group: System/Libraries
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(KF5Service)
 BuildRequires: cmake(KF5Codecs)
 BuildRequires: cmake(KF5Config)
